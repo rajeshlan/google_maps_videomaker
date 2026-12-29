@@ -13,8 +13,8 @@ A lightweight, zero-dependency Python script that condenses large Google Maps lo
 ```powershell
 # With city/state names via OpenStreetMap Nominatim
 python summarize_timeline.py Timeline.json
-
-#streamlit run code.py --server.maxUploadSize=2048
+#run with streamlit and upload the takeout.zip / timeline.json
+streamlit run code.py --server.maxUploadSize=2048
 
 # Offline mode (rounded coordinates only)
 python code.py Timeline.json --no-geocode
